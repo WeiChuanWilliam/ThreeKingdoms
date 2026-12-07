@@ -29,8 +29,8 @@ namespace ThreeKindoms.Core.Terrain
             new RapidsTerrain(),
             new FrozenRiverTerrain(),
             new CoastTerrain(),
-            new CityTerrain(),
-            new StockadeTerrain(),
+            new StrongholdTerrain(),
+            new OutpostTerrain(),
             new ImpassableTerrain(),
         };
 
